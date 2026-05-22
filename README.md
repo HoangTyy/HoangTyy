@@ -1,142 +1,147 @@
-```
-╔══════════════════════════════════════════════════════════════════════════════╗
-║                                                                              ║
-║    ██╗  ██╗ ██████╗  █████╗ ███╗   ██╗ ██████╗    ████████╗██╗   ██╗██╗   ██╗║
-║    ██║  ██║██╔═══██╗██╔══██╗████╗  ██║██╔════╝    ╚══██╔══╝╚██╗ ██╔╝╚██╗ ██╔╝║
-║    ███████║██║   ██║███████║██╔██╗ ██║██║  ███╗       ██║    ╚████╔╝  ╚████╔╝ ║
-║    ██╔══██║██║   ██║██╔══██║██║╚██╗██║██║   ██║       ██║     ╚██╔╝    ╚██╔╝  ║
-║    ██║  ██║╚██████╔╝██║  ██║██║ ╚████║╚██████╔╝       ██║      ██║      ██║   ║
-║    ╚═╝  ╚═╝ ╚═════╝ ╚═╝  ╚═╝╚═╝  ╚═══╝ ╚═════╝        ╚═╝      ╚═╝      ╚═╝   ║
-║                                                                              ║
-╚══════════════════════════════════════════════════════════════════════════════╝
-```
+<div align="center">
 
 ```
-visitor@github:~$ cat /etc/motd
+╔══════════════════════════════════════════════════════════════════════════╗
+║                                                                          ║
+║   ██╗  ██╗ ██████╗  █████╗ ███╗   ██╗ ██████╗  ████████╗██╗   ██╗██╗   ██╗  ║
+║   ██║  ██║██╔═══██╗██╔══██╗████╗  ██║██╔════╝  ╚══██╔══╝╚██╗ ██╔╝╚██╗ ██╔╝  ║
+║   ███████║██║   ██║███████║██╔██╗ ██║██║  ███╗    ██║    ╚████╔╝  ╚████╔╝   ║
+║   ██╔══██║██║   ██║██╔══██║██║╚██╗██║██║   ██║    ██║     ╚██╔╝    ╚██╔╝    ║
+║   ██║  ██║╚██████╔╝██║  ██║██║ ╚████║╚██████╔╝    ██║      ██║      ██║     ║
+║   ╚═╝  ╚═╝ ╚═════╝ ╚═╝  ╚═╝╚═╝  ╚═══╝ ╚═════╝     ╚═╝      ╚═╝      ╚═╝     ║
+║                                                                          ║
+║                    [ HUỲNH HOÀNG TỸ @ VIETNAM ]                          ║
+║                                                                          ║
+╚══════════════════════════════════════════════════════════════════════════╝
 ```
 
+<img src="https://komarev.com/ghpvc/?username=HoangTyy&color=33ff00&style=flat-square&label=VISITORS" alt="Profile Views" />
+
+</div>
+
+---
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### `> $ whoami`
+
+```properties
+user      = Huỳnh Hoàng Tỹ
+alias     = HoangTyy
+role      = Student @ FPT University
+location  = Việt Nam 🇻🇳
+project   = sammi.id.vn
+status    = ONLINE
 ```
-+----------------------------------------------------------------------+
-|  SYSTEM BOOT SEQUENCE INITIATED...                                   |
-|  >> Loading profile: huynh.hoang.tyy                                 |
-|  >> Location: Vietnam 🇻🇳                                            |
-|  >> Status: [ONLINE]                                                 |
-+----------------------------------------------------------------------+
+
+### `> $ cat about.txt`
+
+```
+Xin chào! 👋
+
+I'm Tỹ — a passionate developer and
+student at FPT University, Vietnam.
+
+Currently building & maintaining my
+personal project at sammi.id.vn
+
+I believe in clean code, creative
+design, and continuous learning.
+```
+
+</td>
+<td width="50%" valign="top">
+
+### `> $ ls ./tech-stack/`
+
+```
+languages/
+├── JavaScript    ████████████████░░░░  active
+├── TypeScript    ██████████████░░░░░░  active
+├── HTML/CSS      ████████████████░░░░  active
+└── Python        ██████████░░░░░░░░░░  learning
+
+frameworks/
+├── React         ██████████████░░░░░░  active
+├── Next.js       ████████████░░░░░░░░  active
+├── Node.js       ██████████████░░░░░░  active
+└── TailwindCSS   ████████████████░░░░  active
+
+tools/
+├── Git & GitHub  ████████████████░░░░  daily
+├── VS Code       ████████████████░░░░  daily
+├── Figma         ████████████░░░░░░░░  active
+└── Docker        ████████░░░░░░░░░░░░  learning
+```
+
+</td>
+</tr>
+</table>
+
+---
+
+### `> $ cat ./projects.log`
+
+```
+[ACTIVE]  sammi.id.vn
+          ├── Description : Personal project & portfolio
+          ├── Stack       : Next.js · TailwindCSS · Vercel
+          ├── URL         : https://sammi.id.vn
+          └── Status      : 🟢 Production
+
+[WIP]     Coming soon...
+          └── Status      : ⏳ In progress
 ```
 
 ---
 
-## `$ whoami`
+### `> $ cat /proc/github-stats`
 
-```
-user          : Huỳnh Hoàng Tỹ
-alias         : HoangTyy
-role          : Student @ FPT University
-location      : Việt Nam 🇻🇳
-project       : sammi.id.vn
-status        : Building cool stuff...
-```
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=HoangTyy&show_icons=true&theme=chartreuse-dark&hide_border=true&bg_color=0a0a0a&title_color=33ff00&icon_color=33ff00&text_color=33ff00&ring_color=33ff00" alt="GitHub Stats" height="170" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=HoangTyy&theme=chartreuse-dark&hide_border=true&background=0a0a0a&ring=33ff00&fire=ffb000&currStreakLabel=33ff00&sideLabels=33ff00&currStreakNum=33ff00&sideNums=33ff00&dates=1f521f" alt="GitHub Streak" height="170" />
+</div>
 
----
-
-## `$ cat ./about.md`
-
-```
-> Xin chào! 👋 I'm Tỹ — a passionate student at FPT University, Vietnam.
->
-> I love building things on the internet. Currently crafting and
-> maintaining my personal project at sammi.id.vn — a space where
-> ideas become reality.
->
-> I believe in clean code, creative design, and continuous learning.
-```
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=HoangTyy&layout=compact&theme=chartreuse-dark&hide_border=true&bg_color=0a0a0a&title_color=33ff00&text_color=33ff00" alt="Top Languages" height="170" />
+</div>
 
 ---
 
-## `$ ls -la ./tech-stack/`
+### `> $ netstat --connections`
+
+<div align="center">
 
 ```
-drwxr-xr-x   languages/
-  ├── JavaScript          [████████████████████░░]  active
-  ├── TypeScript          [██████████████████░░░░]  active
-  ├── HTML/CSS            [████████████████████░░]  active
-  └── Python              [████████████░░░░░░░░░]  learning
-
-drwxr-xr-x   frameworks/
-  ├── React               [████████████████░░░░░]  active
-  ├── Next.js             [██████████████░░░░░░░]  active
-  ├── Node.js             [████████████████░░░░░]  active
-  └── TailwindCSS         [████████████████████░]  active
-
-drwxr-xr-x   tools/
-  ├── Git & GitHub        [████████████████████░]  daily
-  ├── VS Code             [████████████████████░]  daily
-  ├── Figma               [██████████████░░░░░░░]  active
-  └── Docker              [████████░░░░░░░░░░░░░]  learning
+╔══════════════════════════════════════════════════╗
+║  ESTABLISHING CONNECTIONS...                      ║
+╠══════════════════════════════════════════════════╣
+║                                                    ║
+║  🌐 Website  : https://sammi.id.vn                ║
+║  🐙 GitHub   : github.com/HoangTyy               ║
+║                                                    ║
+║  CONNECTION STATUS: [OK] ✓                         ║
+╚══════════════════════════════════════════════════╝
 ```
+
+</div>
 
 ---
 
-## `$ cat ./projects.log`
+<div align="center">
 
 ```
-[2025-xx-xx] [ACTIVE]  sammi.id.vn
-                        ├── Description : Personal project & portfolio
-                        ├── Stack       : Next.js, TailwindCSS, Vercel
-                        ├── URL         : https://sammi.id.vn
-                        └── Status      : 🟢 Production
-
-[2025-xx-xx] [WIP]     More projects coming soon...
-                        └── Status      : ⏳ In progress
+╔═══════════════════════════════════════════════════════════════╗
+║  "Talk is cheap. Show me the code." — Linus Torvalds          ║
+╚═══════════════════════════════════════════════════════════════╝
 ```
-
----
-
-## `$ netstat -connect`
-
-```
-╔══════════════════════════════════════════════════════════════╗
-║  ESTABLISHING CONNECTIONS...                                 ║
-╠══════════════════════════════════════════════════════════════╣
-║                                                              ║
-║  🌐 Website    : https://sammi.id.vn                         ║
-║  📧 Email      : [contact via GitHub]                        ║
-║  🐙 GitHub     : github.com/HoangTyy                        ║
-║                                                              ║
-║  CONNECTION STATUS: [OK] ✓                                   ║
-╚══════════════════════════════════════════════════════════════╝
-```
-
----
-
-## `$ cat /proc/github-stats`
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=HoangTyy&show_icons=true&theme=chartreuse-dark&hide_border=true&bg_color=0a0a0a&title_color=33ff00&icon_color=33ff00&text_color=33ff00&ring_color=33ff00" alt="GitHub Stats" width="48%" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=HoangTyy&theme=chartreuse-dark&hide_border=true&background=0a0a0a&ring=33ff00&fire=ffb000&currStreakLabel=33ff00&sideLabels=33ff00&currStreakNum=33ff00&sideNums=33ff00&dates=1f521f" alt="GitHub Streak" width="48%" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=HoangTyy&layout=compact&theme=chartreuse-dark&hide_border=true&bg_color=0a0a0a&title_color=33ff00&text_color=33ff00" alt="Top Languages" width="40%" />
-</p>
-
----
-
-## `$ uptime`
-
-```
- _____________________________________________________
-|                                                       |
-|   "Talk is cheap. Show me the code." — Linus Torvalds |
-|_______________________________________________________|
-```
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=HoangTyy&color=33ff00&style=flat-square&label=PROFILE+VIEWS" alt="Profile Views" />
-</p>
 
 ```
 visitor@github:~$ exit
 logout
 Connection to github.com closed.
 ```
+
+</div>
